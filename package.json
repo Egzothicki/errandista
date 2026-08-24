@@ -1,0 +1,18 @@
+{
+  "name": "errandista",
+  "version": "0.1.0",
+  "description": "Errandista — anyone, anywhere, shops for you. Peer-to-peer errand & grocery delivery marketplace MVP.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}

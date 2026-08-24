@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The board — open errands near you — Errandista</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E8532C'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' font-family='Georgia' font-weight='bold' fill='%23F8F3E7'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<header class="site-head solid">
+  <a class="brand" href="/">Errand<em>ista</em></a>
+  <nav class="site-nav">
+    <a href="/#how">How it works</a>
+    <a href="/request">Write your list</a>
+    <a class="nav-cta" href="/request">Request anything</a>
+  </nav>
+</header>
+
+<main class="app-main">
+  <p class="folio">The board</p>
+  <h1 class="page-title">Somebody needs <em>a hero with a tote bag.</em></h1>
+  <p class="page-sub">Claim an errand in your city, shop the list, deliver it, get paid the fee. Simple as that.</p>
+
+  <div class="flash" id="flash"></div>
+
+  <div class="board-tools">
+    <input id="cityFilter" placeholder="Filter by city — e.g. Bangkok" autocomplete="off">
+    <button class="btn small ghost" id="refresh" type="button">↻ Refresh</button>
+  </div>
+
+  <div class="cards" id="cards"></div>
+  <div class="empty" id="empty" style="display:none">Nothing on the board here yet — tell a friend to post a list.</div>
+</main>
+
+<div class="modal-wrap" id="claimModal">
+  <div class="veil" data-close></div>
+  <div class="modal">
+    <button class="x" data-close type="button">×</button>
+    <h3>Claim this errand</h3>
+    <p>Leave your name and contact so the requester knows who's coming. You'll unlock the delivery address.</p>
+    <div class="fgrid">
+      <label class="f"><span>Your name</span><input id="cName" placeholder="Marco"></label>
+      <label class="f"><span>Phone / WhatsApp</span><input id="cContact" placeholder="+39 333 000 0000"></label>
+    </div>
+    <div class="actions">
+      <button class="btn tomato" id="cGo" type="button">Claim it</button>
+      <button class="btn ghost" data-close type="button">Not now</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-foot">
+  <div class="foot-row" style="margin-top:0;border-top:0;padding-top:0">
+    <span>© 2026 Errandista</span>
+    <span><a href="/">Home</a> · <a href="/request">Write your list</a></span>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+<script src="/js/board.js"></script>
+</body>
+</html>

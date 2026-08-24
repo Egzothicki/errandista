@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Errandista — anyone, anywhere, shops for you</title>
+<meta name="description" content="Write a shopping list. A local errandista buys it and brings it to your door — in any city on Earth.">
+<meta property="og:title" content="Errandista">
+<meta property="og:description" content="The world's market, at your door. Post a list, a local shops it, you get it delivered.">
+<meta property="og:image" content="https://errandista.com/media/hero-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E8532C'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' font-family='Georgia' font-weight='bold' fill='%23F8F3E7'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<header class="site-head" id="head">
+  <a class="brand" href="/">Errand<em>ista</em></a>
+  <nav class="site-nav">
+    <a href="/#how">How it works</a>
+    <a href="/board">Open errands</a>
+    <a href="/#earn">Earn</a>
+    <a class="nav-cta" href="/request">Write your list</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <video autoplay muted loop playsinline poster="/media/hero-poster.jpg">
+    <source src="/media/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-body">
+    <p class="kicker">Anyone · Anywhere · For you</p>
+    <h1><span class="word"><span>Errand</span></span><!--
+ --><span class="word"><span>ista</span></span></h1>
+    <p class="hero-sub">Write a list. A neighbour with good taste <strong>shops it</strong> and walks it to your door.</p>
+    <div class="hero-ctas">
+      <a class="btn tomato" href="/request">Request anything</a>
+      <a class="btn ghost" href="/board">Become an errandista</a>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+</section>
+
+<section class="section manifesto" id="about">
+  <div class="manifesto-grid">
+    <div class="reveal">
+      <p class="folio">№ 00 — The idea</p>
+      <h2 class="display">Groceries have no borders. <em>Neither do we.</em></h2>
+      <p class="lede">Errandista is the people's delivery network. No warehouses, no fleets — just locals who are already at the market, picking up what you need on their way. Post a list from any city on Earth; someone nearby claims it, shops it with care, and hands it over at your door.</p>
+    </div>
+    <aside class="defcard reveal">
+      <div class="word">er·rand·ista</div>
+      <div class="say">/ˌer.ənˈdiː.stə/ · noun</div>
+      <p class="mean">1. A person who runs errands for their neighbours with the flair of a <em>barista</em> and the hustle of a bike courier. 2. The reason your fridge is full.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section how" id="how">
+  <p class="folio">№ 01–03 — The ritual</p>
+  <h2 class="display">Three steps. <em>One doorbell.</em></h2>
+  <div class="steps">
+    <article class="step">
+      <div class="media">
+        <span class="num">№ 01</span>
+        <video autoplay muted loop playsinline poster="/media/step-list-poster.jpg"><source src="/media/step-list.mp4" type="video/mp4"></video>
+      </div>
+      <div class="step-body">
+        <h3>Write the list</h3>
+        <p>Milk, mangoes, that one hot sauce. Add your address and a fair budget — it takes a minute.</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="media">
+        <span class="num">№ 02</span>
+        <video autoplay muted loop playsinline poster="/media/step-shop-poster.jpg"><source src="/media/step-shop.mp4" type="video/mp4"></video>
+      </div>
+      <div class="step-body">
+        <h3>A local shops it</h3>
+        <p>A nearby errandista claims your list and picks every item like it's for their own kitchen.</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="media">
+        <span class="num">№ 03</span>
+        <video autoplay muted loop playsinline poster="/media/step-deliver-poster.jpg"><source src="/media/step-deliver.mp4" type="video/mp4"></video>
+      </div>
+      <div class="step-body">
+        <h3>Delivered by hand</h3>
+        <p>Track it live from claim to doorbell. Pay the items plus a small fee — most of it goes to your errandista.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="world">
+  <video autoplay muted loop playsinline poster="/media/world-poster.jpg">
+    <source src="/media/world.mp4" type="video/mp4">
+  </video>
+  <p class="folio" style="color:var(--butter)">№ 04 — Everywhere</p>
+  <h2 class="display">From Bangkok to Bogotá, <em>somebody's already at the market.</em></h2>
+  <p>Every city already has everything you need — and someone kind enough to carry it. We just introduce you.</p>
+</section>
+
+<section class="section earn" id="earn">
+  <div class="earn-grid">
+    <div class="earn-media reveal">
+      <video autoplay muted loop playsinline poster="/media/step-shop-poster.jpg"><source src="/media/step-shop.mp4" type="video/mp4"></video>
+    </div>
+    <div class="reveal">
+      <p class="folio">№ 05 — The hustle</p>
+      <h2 class="display">Already going to the shop? <em>Get paid for it.</em></h2>
+      <ul>
+        <li>Claim errands in your neighbourhood, on your schedule.</li>
+        <li>Keep the delivery fee plus a cut of the service fee.</li>
+        <li>No car, no uniform, no boss. A tote bag helps.</li>
+      </ul>
+      <a class="btn" href="/board">Browse open errands</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="foot-word">Errandista</div>
+  <div class="foot-row">
+    <span>© 2026 Errandista — the people's delivery network</span>
+    <span>
+      <a href="/request">Request</a> ·
+      <a href="/board">Shop</a> ·
+      <a href="mailto:hello@errandista.com">hello@errandista.com</a>
+    </span>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

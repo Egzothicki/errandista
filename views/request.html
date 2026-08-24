@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Write your list — Errandista</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E8532C'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' font-family='Georgia' font-weight='bold' fill='%23F8F3E7'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<header class="site-head solid">
+  <a class="brand" href="/">Errand<em>ista</em></a>
+  <nav class="site-nav">
+    <a href="/#how">How it works</a>
+    <a href="/board">Open errands</a>
+    <a class="nav-cta" href="/board">Become an errandista</a>
+  </nav>
+</header>
+
+<main class="app-main" id="form-view">
+  <p class="folio">The list</p>
+  <h1 class="page-title">What do you need <em>brought to you?</em></h1>
+  <p class="page-sub">Write it like you'd text a friend. A local errandista will claim it, shop it, and ring your doorbell.</p>
+
+  <div class="flash err" id="flash"></div>
+
+  <div class="req-grid">
+    <div>
+      <section class="paperlist">
+        <h2>Shopping list</h2>
+        <div id="items"></div>
+        <button class="add-item" id="add" type="button">+ add another item</button>
+      </section>
+
+      <section class="fieldset">
+        <h2>Deliver to</h2>
+        <div class="fgrid">
+          <label class="f"><span>City</span><input id="city" placeholder="Bangkok" autocomplete="address-level2"></label>
+          <label class="f"><span>Country</span><input id="country" placeholder="Thailand" autocomplete="country-name"></label>
+          <label class="f wide"><span>Street address</span><input id="address" placeholder="12 Sukhumvit Soi 4, apartment 5B" autocomplete="street-address"></label>
+          <label class="f wide"><span>Drop-off note (optional)</span><textarea id="dropNote" placeholder="Gate code 4471 — call when you're close."></textarea></label>
+        </div>
+      </section>
+
+      <section class="fieldset">
+        <h2>You</h2>
+        <div class="fgrid">
+          <label class="f"><span>Your name</span><input id="reqName" placeholder="Ana" autocomplete="name"></label>
+          <label class="f"><span>Phone / WhatsApp / email</span><input id="contact" placeholder="+66 89 000 0000" autocomplete="tel"></label>
+          <label class="f wide"><span>Estimated cost of the items (USD)</span><input id="budget" type="number" min="1" max="2000" step="1" placeholder="25"></label>
+        </div>
+      </section>
+    </div>
+
+    <aside class="receipt" id="receipt">
+      <h3>* Errandista *</h3>
+      <div id="rItems"></div>
+      <div class="dots"></div>
+      <div class="rline muted"><span>Items (est.)</span><span id="rBudget">$0.00</span></div>
+      <div class="rline muted"><span>Service fee 12%</span><span id="rService">$2.00</span></div>
+      <div class="rline muted"><span>Delivery</span><span id="rDelivery">$4.99</span></div>
+      <div class="dots"></div>
+      <div class="rline total"><span>Est. total</span><span id="rTotal">$6.99</span></div>
+      <p class="note">You pay your errandista on delivery (cash or any app you both like). MVP — no card required, no strings.</p>
+      <button class="btn tomato" id="submit" type="button">Post my errand</button>
+    </aside>
+  </div>
+</main>
+
+<main class="app-main done-wrap" id="done-view" style="display:none">
+  <div class="mark">✓</div>
+  <h1 class="page-title">Your list is <em>on the board.</em></h1>
+  <p class="page-sub" style="margin:1rem auto 0">Save this code — it's how you track your errand. We'll show your address only to the errandista who claims it.</p>
+  <aside class="receipt">
+    <h3>* Order posted *</h3>
+    <div class="rline"><span>Code</span><span class="big-code" id="dCode">ERA-----</span></div>
+    <div class="rline muted"><span>Status</span><span>OPEN — waiting for a claim</span></div>
+    <div class="dots"></div>
+    <div class="rline total"><span>Est. total</span><span id="dTotal">$0.00</span></div>
+    <a class="btn" id="dLink" href="#">Track your errand</a>
+  </aside>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-row" style="margin-top:0;border-top:0;padding-top:0">
+    <span>© 2026 Errandista</span>
+    <span><a href="/">Home</a> · <a href="/board">Open errands</a></span>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+<script src="/js/request.js"></script>
+</body>
+</html>

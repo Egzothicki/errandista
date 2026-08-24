@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track your errand — Errandista</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23E8532C'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' font-family='Georgia' font-weight='bold' fill='%23F8F3E7'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<header class="site-head solid">
+  <a class="brand" href="/">Errand<em>ista</em></a>
+  <nav class="site-nav">
+    <a href="/request">Write your list</a>
+    <a href="/board">Open errands</a>
+    <a class="nav-cta" href="/request">Request anything</a>
+  </nav>
+</header>
+
+<main class="app-main track-wrap">
+  <p class="folio">Tracking</p>
+  <div class="track-head">
+    <h1 class="page-title" id="whereTitle">Your errand</h1>
+    <span class="big-code" id="code">ERA-----</span>
+  </div>
+  <p class="page-sub" id="sub">Fetching the latest…</p>
+
+  <div class="flash" id="flash"></div>
+
+  <ul class="timeline" id="timeline"></ul>
+
+  <aside class="receipt" style="position:static;max-width:420px">
+    <h3>* The list *</h3>
+    <div id="rItems"></div>
+    <div class="dots"></div>
+    <div class="rline muted"><span>Items (est.)</span><span id="rBudget">—</span></div>
+    <div class="rline muted"><span>Service + delivery</span><span id="rFees">—</span></div>
+    <div class="dots"></div>
+    <div class="rline total"><span>Est. total</span><span id="rTotal">—</span></div>
+    <div id="privateBits"></div>
+    <div id="advanceWrap"></div>
+  </aside>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-row" style="margin-top:0;border-top:0;padding-top:0">
+    <span>© 2026 Errandista</span>
+    <span><a href="/">Home</a> · <a href="/board">Open errands</a></span>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+<script src="/js/track.js"></script>
+</body>
+</html>
