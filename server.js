@@ -164,6 +164,6 @@ app.get('/request', (_req, res) => res.sendFile(view('request.html')));
 app.get('/board', (_req, res) => res.sendFile(view('board.html')));
 app.get('/e/:code', (_req, res) => res.sendFile(view('track.html')));
 
-app.use((_req, res) => res.status(404).sendFile(view('index.html')));
+app.use((req, res) => req.path.startsWith('/api/') ? res.status(404).json({ error: 'Not found.' }) : res.status(404).sendFile(view('404.html')));
 
 app.listen(PORT, () => console.log(`errandista listening on :${PORT}`));

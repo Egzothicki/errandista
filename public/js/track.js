@@ -14,12 +14,25 @@
 
   const NAMES = { open: 'Posted', claimed: 'Claimed', shopping: 'Shopping', delivering: 'On the way', delivered: 'Delivered' };
 
+  let timer;
   async function load() {
     let res;
     try {
       res = await E.api(`/api/errands/${code}` + (token ? `?token=${token}` : ''));
     } catch (err) {
-      document.getElementById('sub').textContent = err.message;
+      const wrap = document.querySelector('.track-wrap');
+      if (/no errand/i.test(err.message) || /not found/i.test(err.message)) {
+        clearInterval(timer);
+        wrap.classList.add('missing');
+        document.getElementById('whereTitle').innerHTML = 'No errand <em>with that code.</em>';
+        document.getElementById('sub').textContent = `We couldn't find ${code || 'that code'}. Check the link you were sent, or start a new list.`;
+        if (!document.querySelector('.track-missing')) {
+          document.getElementById('sub').insertAdjacentHTML('afterend',
+            '<div class="track-missing"><a class="btn tomato" href="/request">Write a new list</a><a class="btn ghost" href="/board">See open errands</a></div>');
+        }
+      } else {
+        document.getElementById('sub').textContent = err.message;
+      }
       return;
     }
     const e = res.errand;
@@ -72,5 +85,5 @@
   }
 
   load();
-  setInterval(load, 15000); // poll for live-ish tracking
+  timer = setInterval(load, 15000); // poll for live-ish tracking
 })();
