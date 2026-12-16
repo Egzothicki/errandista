@@ -420,3 +420,6 @@ label.f textarea { resize: vertical; min-height: 66px; }
   background: var(--green); color: var(--cream); display: flex; align-items: center; justify-content: center;
   font-size: 2rem; animation: pop .45s cubic-bezier(.2,.9,.3,1.3);
 }
+
+/* phones: footer links get a full-size tap area (were 15px tall) */
+@media (max-width: 640px) { .foot-row a { display: inline-block; padding: 12px 4px; } }
