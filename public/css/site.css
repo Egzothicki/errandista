@@ -469,7 +469,7 @@ label.f input:focus-visible, label.f textarea:focus-visible, .board-tools input:
 .nav-cta { white-space: nowrap; }
 @media (max-width: 640px) {
   .brand { font-size: 1.15rem; }
-  .nav-cta { font-size: .68rem !important; letter-spacing: .08em !important; padding: .55rem .75rem; }
+  .nav-cta { font-size: .75rem !important; letter-spacing: .06em !important; padding: .6rem .75rem; }
 }
 .req-grid > * { min-width: 0; }
 @media (max-width: 640px) { .paperlist { box-shadow: 6px 6px 0 var(--paper-2), 6px 6px 0 1.5px var(--line); } }
