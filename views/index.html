@@ -71,7 +71,7 @@
     <article class="step">
       <div class="media">
         <span class="num">№ 01</span>
-        <video autoplay muted loop playsinline poster="/media/step-list-poster.jpg"><source src="/media/step-list.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="none" data-lazy poster="/media/step-list-poster.jpg"><source data-src="/media/step-list.mp4" type="video/mp4"></video>
       </div>
       <div class="step-body">
         <h3>Write the list</h3>
@@ -81,7 +81,7 @@
     <article class="step">
       <div class="media">
         <span class="num">№ 02</span>
-        <video autoplay muted loop playsinline poster="/media/step-shop-poster.jpg"><source src="/media/step-shop.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="none" data-lazy poster="/media/step-shop-poster.jpg"><source data-src="/media/step-shop.mp4" type="video/mp4"></video>
       </div>
       <div class="step-body">
         <h3>A local shops it</h3>
@@ -91,7 +91,7 @@
     <article class="step">
       <div class="media">
         <span class="num">№ 03</span>
-        <video autoplay muted loop playsinline poster="/media/step-deliver-poster.jpg"><source src="/media/step-deliver.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="none" data-lazy poster="/media/step-deliver-poster.jpg"><source data-src="/media/step-deliver.mp4" type="video/mp4"></video>
       </div>
       <div class="step-body">
         <h3>Delivered by hand</h3>
@@ -102,8 +102,8 @@
 </section>
 
 <section class="world">
-  <video autoplay muted loop playsinline poster="/media/world-poster.jpg">
-    <source src="/media/world.mp4" type="video/mp4">
+  <video muted loop playsinline preload="none" data-lazy poster="/media/world-poster.jpg">
+    <source data-src="/media/world.mp4" type="video/mp4">
   </video>
   <p class="folio" style="color:var(--butter)">№ 04 — Everywhere</p>
   <h2 class="display">From Bangkok to Bogotá, <em>somebody's already at the market.</em></h2>
@@ -113,7 +113,7 @@
 <section class="section earn" id="earn">
   <div class="earn-grid">
     <div class="earn-media reveal">
-      <video autoplay muted loop playsinline poster="/media/step-shop-poster.jpg"><source src="/media/step-shop.mp4" type="video/mp4"></video>
+      <video muted loop playsinline preload="none" data-lazy poster="/media/step-shop-poster.jpg"><source data-src="/media/step-shop.mp4" type="video/mp4"></video>
     </div>
     <div class="reveal">
       <p class="folio">№ 05 — The hustle</p>
@@ -141,5 +141,14 @@
 </footer>
 
 <script src="/js/app.js"></script>
+<script>
+/* Below-the-fold videos load and play only when they scroll into view, and pause when they leave (saves ~8 MB on phones). */
+(function(){var vs=[].slice.call(document.querySelectorAll('video[data-lazy]'));if(!vs.length)return;
+function start(v){if(!v.dataset.loaded){[].forEach.call(v.querySelectorAll('source[data-src]'),function(s){s.src=s.dataset.src});v.load();v.dataset.loaded=1}var p=v.play();if(p&&p.catch)p.catch(function(){})}
+if(!('IntersectionObserver' in window)){vs.forEach(start);return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?start(e.target):e.target.pause()})},{rootMargin:'200px 0px'});
+vs.forEach(function(v){io.observe(v)})})();
+</script>
+
 </body>
 </html>
